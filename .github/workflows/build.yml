@@ -28,6 +28,8 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Fix openssl link
+        run: brew link --overwrite openssl@3 || true
       - name: Setup Theos
         uses: Randomblock1/theos-action@v1
 
